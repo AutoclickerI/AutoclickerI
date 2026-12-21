@@ -1,0 +1,172 @@
+<svg height="170" width="350" viewBox="0 0 350 170" role="img" aria-labelledby="title desc"
+    version="1.1"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xml:space="preserve">
+    <title id="title">lycoris1600 on solved.ac · Diamond I</title>
+    <desc id="desc">Rating 2,668, 6,252 solved, class 7, current streak 1,542 days. 68% to Ruby V.</desc>
+    <!-- Based on lycoris1600's Mazassumnida v2 card. Tier lettering and design by https://github.com/mazassumnida/mazassumnida -->
+    <style type="text/css">
+        <![CDATA[
+            @keyframes fadeIn {
+                0%{
+                    opacity:0
+                }
+                100%{
+                    opacity:1
+                }
+            }
+            @keyframes delayFadeIn {
+                0%{
+                    opacity:0
+                }
+                80%{
+                    opacity:0
+                }
+                100%{
+                    opacity:1
+                }
+            }
+            @keyframes rateBarAnimation {
+                0% {
+                    stroke-dashoffset: 208.40;
+                }
+                70% {
+                    stroke-dashoffset: 208.40;
+                }
+                100%{
+                    stroke-dashoffset: 35;
+                }
+            }
+            .background {
+                fill: url(#grad);
+            }
+            text {
+                fill: white;
+                font-family: 'Noto Sans KR', sans-serif;
+            }
+            text.boj-handle {
+                font-weight: 700;
+                font-size: 1.30em;
+                animation: fadeIn 1s ease-in-out forwards;
+
+            }
+            text.tier-number {
+                font-size: 3.1em;
+                font-weight: 700;
+                text-anchor: middle;
+                animation: delayFadeIn 2s ease-in-out forwards;
+            }
+            .subtitle {
+                font-weight: 500;
+                font-size: 0.9em;
+            }
+            .value {
+                font-weight: 400;
+                font-size: 0.9em;
+            }
+            .percentage {
+                font-weight: 300;
+                font-size: 0.8em;
+            }
+            .progress {
+                font-size: 0.7em;
+            }
+            .item {
+                animation: delayFadeIn 2s ease-in-out both;
+            }
+            .rate-bar {
+                stroke-dasharray: 208.40;
+                animation: rateBarAnimation 1.5s both ease-in-out;
+            }
+            .tier-title {
+                animation: delayFadeIn 2s ease-in-out forwards;
+            }
+            @media (prefers-reduced-motion: reduce) {
+                .item, .rate-bar, .tier-title, text.boj-handle, text.tier-number {
+                    animation: none;
+                }
+            }
+        ]]>
+    </style>
+    <defs>
+        <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="35%">
+            <stop offset="10%" style="stop-color:#96B8DC;stop-opacity:1">
+                <animate attributeName="stop-opacity" values="0.7; 0.73; 0.9 ; 0.97; 1; 0.97; 0.9; 0.73; 0.7;" dur="4s" repeatCount="indefinite" repeatDur="01:00"></animate>
+            </stop>
+            <stop offset="55%" style="stop-color:#3EA5DB;stop-opacity:1">
+                <animate attributeName="stop-opacity" values="1; 0.95; 0.93; 0.95; 1;" dur="4s" repeatCount="indefinite" repeatDur="01:00"></animate>
+            </stop>
+            <stop offset="100%" style="stop-color:#4D6399;stop-opacity:1">
+                <animate attributeName="stop-opacity" values="1; 0.97; 0.9; 0.83; 0.8; 0.83; 0.9; 0.97; 1;" dur="4s" repeatCount="indefinite" repeatDur="01:00"></animate>
+            </stop>
+        </linearGradient>
+    </defs>
+    <rect width="350" height="170" rx="10" ry="10" class="background"/>
+    <line x1="34" y1="50" x2="34" y2="105" stroke-width="2" stroke="white">
+        <animate attributeName="y2" dur="0.8s" fill="freeze"
+        calcMode="spline" keyTimes="0 ; 0.675 ; 1"
+        keySplines="0 0 1 1 ; 0.5 0 0.5 1" values="50 ; 50 ; 105" />
+    </line>
+    <line x1="34" y1="105" x2="67" y2="125" stroke-width="2" stroke="white">
+        <animate attributeName="x2" dur="1s" fill="freeze"
+        calcMode="spline" keyTimes="0 ; 0.8 ; 1"
+        keySplines="0 0 1 1 ; 0.5 0 0.5 1" values="34 ; 34 ; 67" />
+        <animate attributeName="y2" dur="1s" fill="freeze"
+        calcMode="spline" keyTimes="0 ; 0.8 ; 1"
+        keySplines="0 0 1 1 ; 0.5 0 0.5 1" values="105 ; 105 ; 125" />
+    </line>
+    <line x1="67" y1="125" x2="100" y2="105" stroke-width="2" stroke="white">
+        <animate attributeName="x2" dur="1.2s" fill="freeze"
+        calcMode="spline" keyTimes="0 ; 0.83333 ; 1"
+        keySplines="0 0 1 1 ; 0.5 0 0.5 1" values="67 ; 67 ; 100" />
+        <animate attributeName="y2" dur="1.2s" fill="freeze"
+        calcMode="spline" keyTimes="0 ; 0.83333 ; 1"
+        keySplines="0 0 1 1 ; 0.5 0 0.5 1" values="125 ; 125 ; 105" />
+    </line>
+    <line x1="100" y1="105" x2="100" y2="50" stroke-width="2" stroke="white">
+        <animate attributeName="y2" dur="1.5s" fill="freeze"
+        calcMode="spline" keyTimes="0 ; 0.8 ; 1"
+        keySplines="0 0 1 1 ; 0.5 0 0.5 1" values="105 ; 105 ; 50" />
+    </line>
+
+    <line x1="67" y1="130" x2="34" y2="110" stroke-width="2" stroke="white">
+        <animate attributeName="x2" dur="1.9s" fill="freeze"
+        calcMode="spline" keyTimes="0 ; 0.78947; 1"
+        keySplines="0 0 1 1 ; 0.5 0 0.5 1" values="67 ; 67 ; 34" />
+        <animate attributeName="y2" dur="1.9s" fill="freeze"
+        calcMode="spline" keyTimes="0 ; 0.78947 ; 1"
+        keySplines="0 0 1 1 ; 0.5 0 0.5 1" values="130 ; 130 ; 110" />
+    </line>
+
+    <line x1="67" y1="130" x2="100" y2="110" stroke-width="2" stroke="white">
+        <animate attributeName="x2" dur="1.9s" fill="freeze"
+        calcMode="spline" keyTimes="0 ; 0.78947 ; 1"
+        keySplines="0 0 1 1 ; 0.5 0 0.5 1" values="67 ; 67 ; 100" />
+        <animate attributeName="y2" dur="1.9s" fill="freeze"
+        calcMode="spline" keyTimes="0 ; 0.78947 ; 1"
+        keySplines="0 0 1 1 ; 0.5 0 0.5 1" values="130 ; 130 ; 110" />
+    </line>
+
+    <text x="135" y="44" class="boj-handle">lycoris1600</text>
+    <image href="data:image/png;base64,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" x="18" y="12" height="50px" width="100px" class="tier-title"/>
+    <text x="67" y="100" class="tier-number">1</text>
+    <g class="item" style="animation-delay: 200ms">
+        <text x="135" y="68" class="subtitle">rate</text><text x="225" y="68" class="rate value">2,668</text>
+    </g>
+    <g class="item" style="animation-delay: 400ms">
+        <text x="135" y="87" class="subtitle">solved</text><text x="225" y="87" class="solved value">6,252</text>
+    </g>
+    <g class="item" style="animation-delay: 600ms">
+        <text x="135" y="106" class="subtitle">class</text><text x="225" y="106" class="class value">7</text>
+    </g>
+    <g class="item" style="animation-delay: 800ms">
+        <text x="135" y="125" class="subtitle">streak</text><text x="225" y="125" class="streak value">1,542 days</text>
+    </g>
+    <g class="rate-bar" style="animation-delay: 800ms">
+        <line opacity="1" x1="35" y1="142" x2="208.40" y2="142" stroke-width="4" stroke="floralwhite" stroke-linecap="round"/>
+    </g>
+    <line x1="35" y1="142" x2="290" y2="142" stroke-width="4" stroke-opacity="40%" stroke="floralwhite" stroke-linecap="round"/>
+    <text x="297" y="142" alignment-baseline="middle" class="percentage">68%</text>
+    <text x="293" y="157" class="progress" text-anchor="end">2,668 / 2,700</text>
+</svg>
