@@ -4,7 +4,7 @@
     xmlns:xlink="http://www.w3.org/1999/xlink"
     xml:space="preserve">
     <title id="title">lycoris1600 on solved.ac · Diamond I</title>
-    <desc id="desc">Rating 2,671, 6,252 solved, class 7, current streak 1,544 days. 71% to Ruby V.</desc>
+    <desc id="desc">Rating 2,671, 6,253 solved, class 7, current streak 1,545 days. 71% to Ruby V.</desc>
     <!-- Based on lycoris1600's Mazassumnida v2 card. Tier lettering and design by https://github.com/mazassumnida/mazassumnida -->
     <style type="text/css">
         <![CDATA[
@@ -155,13 +155,13 @@
         <text x="135" y="68" class="subtitle">rate</text><text x="225" y="68" class="rate value">2,671</text>
     </g>
     <g class="item" style="animation-delay: 400ms">
-        <text x="135" y="87" class="subtitle">solved</text><text x="225" y="87" class="solved value">6,252</text>
+        <text x="135" y="87" class="subtitle">solved</text><text x="225" y="87" class="solved value">6,253</text>
     </g>
     <g class="item" style="animation-delay: 600ms">
         <text x="135" y="106" class="subtitle">class</text><text x="225" y="106" class="class value">7</text>
     </g>
     <g class="item" style="animation-delay: 800ms">
-        <text x="135" y="125" class="subtitle">streak</text><text x="225" y="125" class="streak value">1,544 days</text>
+        <text x="135" y="125" class="subtitle">streak</text><text x="225" y="125" class="streak value">1,545 days</text>
     </g>
     <g class="rate-bar" style="animation-delay: 800ms">
         <line opacity="1" x1="35" y1="142" x2="216.05" y2="142" stroke-width="4" stroke="floralwhite" stroke-linecap="round"/>
